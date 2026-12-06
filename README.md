@@ -6,7 +6,7 @@ Photograph the service bill and the estimate. FairFix reads every line, checks i
 
 Built for the Nebius x NVIDIA Global AI Hackathon (Best Apps & Agents track) with NVIDIA Nemotron models on Nebius Token Factory. Licence: MIT.
 
-> Live demo: _add URL_ · Demo video: _add YouTube URL_
+> Live demo: https://fairfix-5luk.onrender.com/
 
 ## The problem
 
